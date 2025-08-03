@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    padding: 20px;
+}
+canvas {
+    border: 2px solid black;
+    background: white;
+    margin: 10px 0;
+}
+button {
+    padding: 5px 10px;
+    margin-left: 5px;
+}
+#guess-section input {
+    padding: 5px;
+    width: 200px;
+}
